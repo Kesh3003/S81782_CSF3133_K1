@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoKampus Volunteer Day</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerA.css">
+</head>
+<body>
+    <!--
+    Error 1 (Line 8): .banner has position: static instead of position: relative, breaking absolute positioning of .banner-text.
+    Error 2 (Line 12): background-color uses rgb(0, 0, 0) instead of rgba(0, 0, 0, 0.5) for transparency.
+    Error 3 (Line 39): getElementsByClassName("slides") does not match HTML class "slide".
+    Error 4 (Line 45): slides[slideIndex] causes an out-of-bounds error; should be slides[slideIndex - 1].
+    Error 5 (Line 46): setTimeout(showSlides(), 3000) calls the function immediately instead of passing reference showSlides.
+    Error 6 (Line 50): Missing semicolon after let progress = 0.
+    Error 7 (Line 51): getElementById("Join") does not match lowercase id="join" in HTML.
+    Error 8 (Line 52): Condition progress <= 100 allows progress to reach 110%; should be progress < 100.
+    Error 9 (Line 54): style.width = progress is missing the "%" unit; should be progress + "%".
+    Error 10 (Line 58): querySelector("collapsible") is missing the class dot prefix ".collapsible".
+    Error 11 (Line 61): Assignment operator (=) used instead of comparison operator (===) in if condition.
+    -->
+
+    <!-- Fixed Vertical Side Navigation -->
+    <nav class="sidenav">
+        <a href="#banner-section">Home</a>
+        <a href="#gallery-section">Activities</a>
+        <a href="#progress-section">Registration</a>
+        <a href="#faq-section">FAQ</a>
+    </nav>
+
+    <!-- Main Content Wrapper (offset from side navigation) -->
+    <main class="main-content">
+        <!-- Banner Section -->
+        <section id="banner-section" class="banner">
+            <img src="banner.jpg" alt="Students cleaning the beach">
+            <h1 class="banner-text">EcoKampus Volunteer Day</h1>
+        </section>
+
+        <!-- Automatic Slideshow Section -->
+        <section id="gallery-section" class="section-box">
+            <h2>Past Activities</h2>
+            <div class="slide"><img src="photo1.jpg" alt="Beach clean-up"></div>
+            <div class="slide"><img src="photo2.jpg" alt="Tree planting"></div>
+            <div class="slide"><img src="photo3.jpg" alt="Recycling booth"></div>
+        </section>
+
+        <!-- Volunteer Progress Section -->
+        <section id="progress-section" class="section-box">
+            <h2>Volunteer Registration Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="bar">0%</div>
+            </div>
+            <p id="status-msg" class="status-text"></p>
+            <button id="join" type="button">Join as Volunteer</button>
+            <button id="reset" type="button">Reset</button>
+        </section>
+
+        <!-- Frequently Asked Questions Section -->
+        <section id="faq-section" class="section-box">
+            <h2>Frequently Asked Questions</h2>
+            
+            <button class="collapsible" type="button">Who can join?</button>
+            <div class="content"><p>All UMT students are welcome.</p></div>
+
+            <button class="collapsible" type="button">What should I bring?</button>
+            <div class="content"><p>Please bring a reusable water bottle, hat, and wear comfortable outdoor shoes.</p></div>
+
+            <button class="collapsible" type="button">Will merit points and certificates be provided?</button>
+            <div class="content"><p>Yes, all registered participants will receive e-certificates and UMT MyStar merit points.</p></div>
+        </section>
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerA.js"></script>
+</body>
+</html>

@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Studio Portfolio | Lab Exercise 7</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="sidenav" id="mySidenav">
+        <a href="#home" class="nav-link active"><i class="fas fa-home"></i> Home</a>
+        <a href="#showcase" class="nav-link"><i class="fas fa-images"></i> Showcase</a>
+        <a href="#about" class="nav-link"><i class="fas fa-user"></i> Profile & Skills</a>
+        <a href="#faq" class="nav-link"><i class="fas fa-question-circle"></i> FAQs</a>
+        <a href="#portal" class="nav-link"><i class="fas fa-sign-in-alt"></i> Client Login</a>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <div class="main-content">
+
+        <!-- TRANSPARENT IMAGE TEXT -->
+        <header id="home" class="hero-section">
+            <div class="hero-overlay-box">
+                <h1>Crafting Visual Stories &amp; Digital Experiences</h1>
+                <p>Modern Web Design, Motion Graphics &amp; Interactive Front-End Solutions</p>
+                <a href="#showcase" class="btn-primary">Explore Work</a>
+            </div>
+        </header>
+
+        <!-- AUTOMATIC SLIDESHOW -->
+        <section id="showcase" class="section-container">
+            <h2 class="section-title">Featured Project Showcase</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=1200&q=80" alt="Brand Identity">
+                    <div class="slide-caption">01 / Minimalist Brand Identity &amp; Typography</div>
+                </div>
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1547658719-da2b51169166?auto=format&fit=crop&w=1200&q=80" alt="Web Architecture">
+                    <div class="slide-caption">02 / Responsive Web Interfaces &amp; UI Systems</div>
+                </div>
+                <div class="slide fade">
+                    <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1200&q=80" alt="Digital Art">
+                    <div class="slide-caption">03 / Generative Visuals &amp; Event Media</div>
+                </div>
+            </div>
+            <!-- Slide Indicators -->
+            <div class="dots-container">
+                <span class="dot" onclick="currentSlide(1)"></span>
+                <span class="dot" onclick="currentSlide(2)"></span>
+                <span class="dot" onclick="currentSlide(3)"></span>
+            </div>
+        </section>
+
+        <!-- PROFILE CARD & PROGRESS BAR -->
+        <section id="about" class="section-container split-grid">
+            <!-- Profile Card -->
+            <div class="profile-card">
+                <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=500&q=80" alt="Creator Portrait" class="profile-img">
+                <div class="profile-body">
+                    <h3>Alya Sofea</h3>
+                    <p class="profile-title">Lead Creative Developer &amp; Designer</p>
+                    <p class="profile-desc">Specializing in clean front-end architecture, interactive web design, and bespoke digital visuals.</p>
+                    <div class="social-icons">
+                        <a href="#" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Behance"><i class="fab fa-behance"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Bars -->
+            <div class="skills-card">
+                <h3>Technical Proficiency &amp; Project Completion</h3>
+                <p class="skill-subtext">Click the button below to animate live progress metrics.</p>
+
+                <div class="progress-item">
+                    <div class="progress-label"><span>HTML5 &amp; Semantic Layout</span><span id="pct-1">95%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-target="95%"></div></div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-label"><span>CSS3 Responsive Styling</span><span id="pct-2">90%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-target="90%"></div></div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-label"><span>JavaScript DOM Interactivity</span><span id="pct-3">85%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-target="85%"></div></div>
+                </div>
+
+                <div class="progress-item">
+                    <div class="progress-label"><span>Current Studio Sprint Completion</span><span id="pct-4">75%</span></div>
+                    <div class="progress-track"><div class="progress-fill" data-target="75%"></div></div>
+                </div>
+
+                <button id="animateProgressBtn" class="btn-secondary">Reload Progress Bars</button>
+            </div>
+        </section>
+
+        <!-- COLLAPSIBLE SECTION (FAQs) -->
+        <section id="faq" class="section-container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+
+            <div class="accordion-item">
+                <button class="collapsible">What services do you offer for web projects?</button>
+                <div class="collapsible-content">
+                    <p>We provide full front-end web development, responsive landing pages, UI/UX prototyping, and custom visual asset creation tailored to modern brands.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="collapsible">How long does a typical homepage build take?</button>
+                <div class="collapsible-content">
+                    <p>A standard interactive homepage takes between 5 to 10 business days, including layout wireframing, responsive CSS styling, and JavaScript testing.</p>
+                </div>
+            </div>
+
+            <div class="accordion-item">
+                <button class="collapsible">Are all websites optimized for mobile devices?</button>
+                <div class="collapsible-content">
+                    <p>Yes. Every layout uses fluid CSS grids, flexible media queries, and adaptive navigation to ensure seamless usability across smartphones, tablets, and desktops.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- FORM ON IMAGE -->
+        <section id="portal" class="form-bg-section">
+            <form class="overlay-form" id="loginForm">
+                <h2>Client Portal Access</h2>
+                <p>Sign in to view project milestones and download assets.</p>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label for="password">Password</label>
+                <input type="password" id="password" placeholder="Enter your password" required>
+
+                <button type="submit" class="btn-primary full-width">Sign In</button>
+                <p id="formFeedback" class="form-feedback"></p>
+            </form>
+        </section>
+
+        <footer>
+            <p>&copy; 2026 Studio Portfolio | Lab Exercise 7</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

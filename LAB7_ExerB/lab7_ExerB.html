@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KampusFit Club</title>
+    <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="lab7_ExerB.css">
+</head>
+<body>
+
+    <!-- Fixed Left Side Navigation -->
+    <nav class="sidenav">
+        <a href="#about">About</a>
+        <a href="#coach">Coach</a>
+        <a href="#join">Join</a>
+    </nav>
+
+    <!-- Main Content Area -->
+    <main class="main-content">
+
+        <!-- 1. Transparent Image Text Banner -->
+        <header class="banner">
+            <img src="fitbanner.jpg" alt="Students jogging on campus track">
+            <div class="banner-overlay">
+                <h1>KampusFit Club</h1>
+                <p>Train Together, Stay Active, Feel Your Best on Campus</p>
+            </div>
+        </header>
+
+        <!-- About Section -->
+        <section id="about" class="content-section">
+            <h2>About KampusFit</h2>
+            <p>KampusFit is a student-led fitness and wellness club open to all UMT students. We run weekly cardio workouts, strength circuits, and stretch sessions designed for beginners and regular gym-goers alike.</p>
+        </section>
+
+        <!-- 3. Coach Profile Card Section -->
+        <section id="coach" class="content-section">
+            <h2>Meet Our Head Coach</h2>
+            <div class="profile-card">
+                <img src="coach.jpg" alt="Head Coach" class="profile-img">
+                <h3>Coach Jospeh Vijay</h3>
+                <p class="coach-title">Certified Fitness &amp; Conditioning Coach</p>
+                <p class="coach-bio">Helping students build strength, stamina, and healthy daily routines through fun group training.</p>
+                <div class="social-links">
+                    <a href="https://instagram.com" target="_blank">Instagram</a>
+                    <a href="https://facebook.com" target="_blank">Facebook</a>
+                    <a href="https://linkedin.com" target="_blank">LinkedIn</a>
+                </div>
+                <button type="button" class="contact-btn" onclick="alert('Contact Coach Vijay at cjvijay@kampusfit.umt.edu.my')">Contact</button>
+            </div>
+        </section>
+
+        <!-- 4 & 5. Form on Image & Progress Bar Section -->
+        <section id="join" class="join-bg-section">
+            <div class="form-card">
+                <h2>Join KampusFit Today</h2>
+
+                <!-- Progress Bar Inside Form Card -->
+                <div class="progress-section">
+                    <p id="progress-label">Form Completion: 0%</p>
+                    <div class="progress-container">
+                        <div id="progress-bar" class="progress-bar"></div>
+                    </div>
+                </div>
+
+                <!-- Sign-Up Form -->
+                <form id="signup-form">
+                    <label for="fullname">Full Name</label>
+                    <input type="text" id="fullname" name="fullname" class="form-input" placeholder="e.g. Aina Sofea" required>
+
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" class="form-input" placeholder="e.g. aina@ocean.umt.edu.my" required>
+
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" class="form-input" placeholder="e.g. 012-3456789" required>
+
+                    <label for="activity">Preferred Activity</label>
+                    <select id="activity" name="activity" class="form-input" required>
+                        <option value="">-- Select an activity --</option>
+                        <option value="cardio">Cardio Bootcamp</option>
+                        <option value="strength">Strength Training</option>
+                        <option value="yoga">Morning Stretch &amp; Yoga</option>
+                    </select>
+
+                    <button type="submit" class="submit-btn">Submit Application</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Link to external JavaScript file -->
+    <script src="lab7_ExerB.js"></script>
+</body>
+</html>
